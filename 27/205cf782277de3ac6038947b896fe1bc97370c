@@ -1,0 +1,90 @@
+execution/review/web/src/i18n.ts
+  s_63e835eb864491::t_0ed002360dc98d 355
+  s_63e835eb864491::t_6d6d8e933e02a9 486
+  s_23bdd9c0172d9e::t_ade0a94c748baa 907-908
+  s_23bdd9c0172d9e::t_cc77f1204248bb 449-450
+  s_63e835eb864491::t_199e43c2a2363a 28
+execution/review/web/src/console.css
+  s_63e835eb864491::t_645552db971edb 172,181
+  s_63e835eb864491::t_3a869ed6f0a74d 400-418
+  s_4d429c203b3d0a::t_a87c000eae7484 4
+  h_da32729ff218bd 175
+  s_8a5de438d552a7::t_eb24c03b206c8d 566
+execution/review/web/src/workflow.css
+  s_0795403c4585ae::t_b64020e29dfd24 90,96,104-105,107
+  s_0795403c4585ae::t_5b911ea0a191b9 624,626
+  s_63e835eb864491::t_691d6714d7bb33 91-95
+  s_63e835eb864491::t_a6062c7eebc2f6 625
+  s_0795403c4585ae::t_e6512404c0f7ed 80-81
+execution/review/web/src/components/RecordingWorkflowView.vue
+  s_23bdd9c0172d9e::t_31873268549711 145,155,158-160
+  s_0795403c4585ae::t_5e032c4b43f340 46,225
+  s_23bdd9c0172d9e::t_e1981766a84b07 121-123
+  s_23bdd9c0172d9e::t_07721def2c2694 261-263,272,274-276,301-309,311-313
+  s_23bdd9c0172d9e::t_661070afbc3d21 231,235
+  s_23bdd9c0172d9e::t_db31fa9149d8e4 177
+  s_23bdd9c0172d9e::t_a54e1255194550 6-9,12,18
+  s_23bdd9c0172d9e::t_9d4734449c232a 28-30,32-42,45,47-84,86-93
+  s_23bdd9c0172d9e::t_2299966c61e6f5 219-220
+execution/review/web/src/components/RecordingCatalog.vue
+  s_63e835eb864491::t_639e985d4676c0 6
+  s_63e835eb864491::t_396b2bdb4737a2 39
+  s_63e835eb864491::t_a8a462495593f3 60-61,63-66
+execution/review/web/src/components/RecordingConsole.vue
+  s_4d429c203b3d0a::t_0bb37b0b76e160 2
+execution/review/web/src/assets/ucd/skills-empty.svg
+  h_da32729ff218bd 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "27205cf782277de3ac6038947b896fe1bc97370c",
+  "prompts": {},
+  "humans": {
+    "h_da32729ff218bd": {
+      "author": "c30046905 <chenchao256@huawei.com>"
+    }
+  },
+  "sessions": {
+    "s_0795403c4585ae": {
+      "agent_id": {
+        "tool": "codeagentcli",
+        "id": "a3750f19-8c37-4a48-aec0-6b808b028f66",
+        "model": "DeepSeek-V4.1-Flash-1017-CodeAgent"
+      },
+      "human_author": "c30046905 <chenchao256@huawei.com>"
+    },
+    "s_23bdd9c0172d9e": {
+      "agent_id": {
+        "tool": "codeagentcli",
+        "id": "2fd31462-9639-498e-b53d-47da2e90a54c",
+        "model": "DeepSeek-V4.1-Flash-1017-CodeAgent"
+      },
+      "human_author": "c30046905 <chenchao256@huawei.com>"
+    },
+    "s_4d429c203b3d0a": {
+      "agent_id": {
+        "tool": "codeagentcli",
+        "id": "1186860b-1193-4952-b917-47961e2ae407",
+        "model": "DeepSeek-V4.1-Flash-1017-CodeAgent"
+      },
+      "human_author": "c30046905 <chenchao256@huawei.com>"
+    },
+    "s_63e835eb864491": {
+      "agent_id": {
+        "tool": "codeagentcli",
+        "id": "b4ed7dca-7fbe-4a0b-9f4b-29bdf32170f8",
+        "model": "DeepSeek-V4.1-Flash-1017-CodeAgent"
+      },
+      "human_author": "c30046905 <chenchao256@huawei.com>"
+    },
+    "s_8a5de438d552a7": {
+      "agent_id": {
+        "tool": "codeagentcli",
+        "id": "e35cd87e-7dcf-4ed5-ad12-7ecefed7bb10",
+        "model": "DeepSeek-V4.1-Flash-1017-CodeAgent"
+      },
+      "human_author": "c30046905 <chenchao256@huawei.com>"
+    }
+  }
+}
