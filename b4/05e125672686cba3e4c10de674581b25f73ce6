@@ -1,0 +1,32 @@
+execution/review/web/src/assets/ucd/workflow-loading.svg
+  s_f7bee8f37177a0::t_de60d1d4ccf475 1-11
+execution/review/web/src/components/RecordingWorkflowView.vue
+  h_da32729ff218bd 10,139-144,260-269,335
+execution/review/web/src/console.css
+  h_da32729ff218bd 124,587
+execution/review/web/src/i18n.ts
+  h_da32729ff218bd 405-406,865-866
+execution/review/web/src/workflow.css
+  h_da32729ff218bd 173-174,251-252,259-261,265,267,269,277-315,651
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "b405e125672686cba3e4c10de674581b25f73ce6",
+  "prompts": {},
+  "humans": {
+    "h_da32729ff218bd": {
+      "author": "c30046905 <chenchao256@huawei.com>"
+    }
+  },
+  "sessions": {
+    "s_f7bee8f37177a0": {
+      "agent_id": {
+        "tool": "codeagentcli",
+        "id": "405da0ab-95b6-4b68-a744-de8bf8be8d4b",
+        "model": "DeepSeek-V4.1-Flash-1017-CodeAgent"
+      },
+      "human_author": "c30046905 <chenchao256@huawei.com>"
+    }
+  }
+}
